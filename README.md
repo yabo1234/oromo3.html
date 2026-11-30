@@ -1,7 +1,8 @@
 # EU–Africa News
 
-A static GitHub Pages site linking readers to current news about the European
-Union, African Union, and their partnership.
+A static GitHub Pages site highlighting current news about Ethiopia and
+Zimbabwe, alongside coverage of the European Union, African Union, and their
+partnership.
 
 ## Live site
 
@@ -9,10 +10,11 @@ Union, African Union, and their partnership.
 
 ## News links
 
-The topic cards open Google News searches, where headlines and dates are
-maintained by Google News and the publishers it indexes. The official-source
-cards link directly to EU and AU institutional newsrooms. The site does not
-fetch, select, or independently verify headlines.
+The Ethiopia and Zimbabwe cards open Google News searches for current coverage,
+politics, and the economy. Headlines and dates are maintained by Google News
+and the publishers it indexes. EU and AU source cards link directly to
+institutional newsrooms. The site does not fetch, select, or independently
+verify headlines.
 
 The search box filters the links on this page; it does not search the web.
 

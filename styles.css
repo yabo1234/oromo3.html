@@ -384,6 +384,13 @@ section {
   display: inline-block;
 }
 
+.country-heading {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
 .section-intro {
   color: var(--color-text-muted);
   margin-bottom: 1.25rem;
@@ -438,6 +445,7 @@ section {
 }
 
 html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .country-heading,
 html[data-theme="dark"] .card-link {
   color: #a4d8b8;
 }
